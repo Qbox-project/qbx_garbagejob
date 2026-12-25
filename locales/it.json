@@ -5,11 +5,24 @@
         "not_enough": "Non hai abbastanza soldi, (%s richiesti per la cauzione)",
         "too_far": "Sei troppo lontano dal punto di consegna",
         "early_finish": "A causa della fine anticipata (Completati: %s Totali: %s), la cauzione non verrà restituita",
-        "never_clocked_on": "Non hai mai timbrato il cartellino!"
+        "never_clocked_on": "Non hai mai timbrato il cartellino!",
+        "all_occupied": "Tutti i parcheggi sono occupati"
     },
     "success": {
         "clear_routes": "Percorso cancellato. Avevi %s percorsi",
         "pay_slip": "Hai ottenuto $%s in busta paga più %s e sono stati accreditati sul tuo conto bancario!"
+    },
+    "target": {
+        "talk": "Parla con il netturbino",
+        "grab_garbage": "Prendi il sacco della spazzatura",
+        "dispose_garbage": "Smaltisci il sacco della spazzatura"
+    },
+    "menu": {
+        "header": "Netturbino - Menu Principale",
+        "collect": "Ritira la paga",
+        "return_collect": "Riporta il camion e ritira qui la paga!",
+        "route": "Richiedi un percorso",
+        "request_route": "Richiedi un percorso di raccolta rifiuti"
     },
     "info": {
         "payslip_collect": "[E] - Busta paga",
@@ -34,7 +47,9 @@
         "payout_deposit": "(+ $%s di cauzione)",
         "store_truck": "[E] - Deposita camion",
         "get_truck": "[E] - Camion della spazzatura",
-        "stops_left": "You have %s stops left!"
+        "picking_bag": "Prendendo il sacco della spazzatura..",
+        "talk": "[E] Parla con il netturbino",
+        "stops_left": "Ti restano %s fermate!"
     },
     "warning": {}
 }
