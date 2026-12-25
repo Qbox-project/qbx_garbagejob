@@ -1,6 +1,6 @@
 {
     "error": {
-        "cancled": "Abgebrochen",
+        "cancel": "Abgebrochen",
         "no_truck": "Du hast keinen Müllwagen!",
         "not_enough": "Nicht Genug Geld (%s Benötigt)",
         "too_far": "Du bist zu weit von der Abgabestelle entfernt",

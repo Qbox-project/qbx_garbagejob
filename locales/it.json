@@ -1,6 +1,6 @@
 {
     "error": {
-        "cancled": "Annullato",
+        "cancel": "Annullato",
         "no_truck": "Non hai un camion!",
         "not_enough": "Non hai abbastanza soldi, (%s richiesti per la cauzione)",
         "too_far": "Sei troppo lontano dal punto di consegna",
