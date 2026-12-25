@@ -5,11 +5,24 @@
         "not_enough": "Nicht Genug Geld (%s Benötigt)",
         "too_far": "Du bist zu weit von der Abgabestelle entfernt",
         "early_finish": "Wegen des frühen Endes (Abgeschlossen: %s Maximal: %s), Wird ihre Kaution nicht zurückerstattet.",
-        "never_clocked_on": "Du hast nicht gearbeitet!"
+        "never_clocked_on": "Du hast nicht gearbeitet!",
+        "all_occupied": "Alle Parkplätze sind belegt"
     },
     "success": {
         "clear_routes": "Gelöschte Benutzerrouten, die sie hatten %s gespeicherte Routen",
         "pay_slip": "Du hast $%s, Deine Gehaltsabrechnung %s wurde auf dein Bankkonto überwiesen!"
+    },
+    "target": {
+        "talk": "Mit dem Müllmann sprechen",
+        "grab_garbage": "Müllsack nehmen",
+        "dispose_garbage": "Müllsack entsorgen"
+    },
+    "menu": {
+        "header": "Müllabfuhr-Hauptmenü",
+        "collect": "Gehalt abholen",
+        "return_collect": "Gib den Müllwagen zurück und hol dir hier dein Gehalt ab!",
+        "route": "Route anfordern",
+        "request_route": "Fordere eine Müllroute an"
     },
     "info": {
         "payslip_collect": "~g~E~w~ - Gehalt",
@@ -34,7 +47,9 @@
         "payout_deposit": "(+ $%s eingelagert)",
         "store_truck": "~g~E~w~ - Müllwagen Einparken",
         "get_truck": "~g~E~w~ - Müllwagen",
-        "stops_left": "You have %s stops left!"
+        "picking_bag": "Müllsack wird aufgehoben..",
+        "talk": "[E] - Mit dem Müllmann sprechen",
+        "stops_left": "Verbleibende Stopps: %s"
     },
     "warning": {}
 }

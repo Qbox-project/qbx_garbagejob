@@ -44,11 +44,11 @@
         "garbage_in_truck": "Jeter le sac dans la benne à ordures..",
         "stand_here": "Tenez vous ici..",
         "found_crypto": "Vous avez trouvé une cryptostick sur le sol",
-        "payout_deposit": "(+ $%s deposit)",
+        "payout_deposit": "(+ $%s de caution)",
         "store_truck": "[E] - Garer le Camion Benne",
         "get_truck": "[E] - Sortir un Camion Benne",
         "picking_bag": "Ramassage du sac poubelle...",
         "talk": "[E] Parler avec l'éboueur",
-        "stops_left": "You have %s stops left!"
+        "stops_left": "Il vous reste %s arrêts!"
     }
 }

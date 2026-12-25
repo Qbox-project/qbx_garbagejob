@@ -5,7 +5,7 @@
         "not_enough": "Dinero insuficiente, necesitas (%s)",
         "too_far": "Estás demasiado lejos del punto de entrega",
         "early_finish": "Porque regresaste antes de terminar (Completado: %s total: %s), Tu depósito no será devuelto.",
-        "never_clocked_on": "You never clocked on!",
+        "never_clocked_on": "¡Nunca empezaste tu turno!",
         "all_occupied": "Todas los lugares de aparcamiento están ocupados"
     },
     "success": {
@@ -49,7 +49,7 @@
         "get_truck": "[E] - Camión de la basura",
         "picking_bag": "Agarrando bolsa de basura..",
         "talk": "[E] Hablar con el hombre de la basura",
-        "stops_left": "You have %s stops left!"
+        "stops_left": "¡Te quedan %s paradas!"
     },
     "warning": {}
 }

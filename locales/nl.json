@@ -49,6 +49,6 @@
         "get_truck": "[E] - Vuilniswagen",
         "picking_bag": "Vuilniszak oppakken..",
         "talk": "[E] Praat ment Vuilnisman",
-        "stops_left": "You have %s stops left!"
+        "stops_left": "Resterende stops: %s"
     }
 }
