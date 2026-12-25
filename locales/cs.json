@@ -1,6 +1,6 @@
 {
     "error": {
-        "cancled": "Zrušeno",
+        "cancel": "Zrušeno",
         "no_truck": "Nemáte žádný vůz!",
         "not_enough": "Nedostatek peněz (%s potřebných)",
         "too_far": "Jste příliš daleko od místa doručení",
