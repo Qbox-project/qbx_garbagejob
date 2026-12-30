@@ -502,6 +502,7 @@ AddEventHandler('qb-garbagejob:client:RequestRoute', function()
             end
             if occupied then
                 exports.qbx_core:Notify(locale('error.all_occupied'))
+                return
             end
         end
         currentStop = firstStop
