@@ -17,7 +17,23 @@ local garbText = false
 local trucText = false
 local pedsSpawned = false
 
+local function clearStop()
+    if pZone then
+        if pZone.insideZone then pZone:onExit() end
+        pZone:remove()
+        pZone = nil
+    end
+    if garbageBinZone then
+        exports.ox_target:removeZone(garbageBinZone)
+        garbageBinZone = nil
+    end
+    if garbageObject then
+        DeleteEntity(garbageObject)
+    end
+end
+
 local function setupClient()
+    clearStop()
     garbageVehicle = nil
     hasBag = false
     currentStop = 0
@@ -62,6 +78,7 @@ local function garbageMenu()
 end
 
 local function BringBackCar()
+    clearStop()
     DeleteVehicle(garbageVehicle)
     if endBlip then
         RemoveBlip(endBlip)
@@ -80,6 +97,7 @@ end
 
 local function DeleteZone()
     pZone:remove()
+    pZone = nil
 end
 
 local function SetRouteBack()
