@@ -136,6 +136,8 @@ local function DeliverAnim()
                 SetGarbageRoute()
                 exports.qbx_core:Notify(locale('info.all_bags'))
                 SetVehicleDoorShut(garbageVehicle, 5, false)
+            elseif nextStop == 0 then
+                SetGarbageRoute()
             else
                 if hasMoreStops and nextStop == currentStop then
                     exports.qbx_core:Notify(locale('info.depot_issue'))
@@ -291,7 +293,7 @@ local function runWorkLoop()
                                     SetGarbageRoute()
                                     exports.qbx_core:Notify(locale('info.all_bags'))
                                     SetVehicleDoorShut(garbageVehicle, 5, false)
-                                else
+                                elseif nextStop ~= 0 then
                                     if hasMoreStops and nextStop == currentStop then
                                         exports.qbx_core:Notify(locale('info.depot_issue'))
                                         amountOfBags = 0
